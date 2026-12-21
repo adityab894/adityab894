@@ -8,8 +8,10 @@ I build developer communities and help engineers get started with APIs and devel
 
 Start with a project or a tutorial:
 
+- [API Middleware in Go](https://github.com/adityab894/APIMiddleware): a hands-on tutorial that builds an orders API with the Go standard library and demonstrates middleware, request logging, and API-key checks.
+- [API Gateway / SchemaSync](https://github.com/adityab894/api-gateway): a tool that tracks schema versions and API consumers, flags breaking changes, and makes compatibility and approvals visible in a dashboard.
+- [Wedding In Minutes](https://github.com/adityab894/weddinginminutes): a Next.js site for wedding reels, films, and packages, with booking enquiries handled through Cloudflare Workers and D1.
 - [Inkwell](https://github.com/adityab894/inkwell): a writing and publishing platform.
-- [API Middleware in Go](https://github.com/adityab894/APIMiddleware): a practical walkthrough using the standard library.
 - [NavRover](https://github.com/adityab894/NavRover): ROS-based rover simulation, navigation, and mapping.
 
 ## Find me elsewhere
@@ -17,3 +19,4 @@ Start with a project or a tutorial:
 - [Portfolio](https://adityabisht.tech)
 - [LinkedIn](https://linkedin.com/in/aditya894)
 - [Technical articles](https://medium.com/@adityabisht894)
+
